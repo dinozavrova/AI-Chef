@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+:root {
+  --header-logotext: #141413;
+  --header-background: #ffffff;
+  --body-color: #fafaf8;
+  --main-form-text: #6b7280;
+}
+
+body{
+  background-color: var(--body-color);
+}
+
+.header-inner {
+  background-color: var(--header-background);
+  height: 111px;
+  padding-block: 24px;
+  padding-inline: 16px;
+  box-shadow:
+    0px 1px 3px 0px rgba(0, 0, 0, 0.1),
+    0px 1px 2px 0px rgba(0, 0, 0, 0.06);
+}
+
+.header-logo {
+  font-size: 60px;
+  line-height: 60px;
+  letter-spacing: -0.05em;
+  color: var(--header-logotext);
+  font-weight: 200;
+}
+
+.add-ingredient-form {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 70px;
+}
+
+.add-ingredient-button {
+  background: var(--header-logotext);
+  color: var(--header-background);
+  width: 183px;
+  height: 38px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.add-ingredient-input {
+  max-width: 400px;
+  min-width: 150px;
+  height: 38px;
+  padding: 9px 13px;
+  color: var(--main-form-text);
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.05);
+  flex-grow: 1;
+}
